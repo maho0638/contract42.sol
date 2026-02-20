@@ -1,0 +1,1 @@
+# contract42.sol
